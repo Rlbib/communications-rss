@@ -8857,7 +8857,7 @@
     "Ville": "BLOIS",
     "URL_de_l_image": "https://fichiers.numerique.gouv.fr/media/preview/item/7c7182fb-ded3-4702-9231-7961241d7187/visuel_deinos_sauros.jpg",
     "Lien": "",
-    "Reservation": "FALSE",
+    "Reservation": "TRUE",
     "Agents_Prevus": [],
     "Animateurs_Biblio": [],
     "Besoin_RH": 1,
