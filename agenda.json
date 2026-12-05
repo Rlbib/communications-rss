@@ -9856,7 +9856,7 @@
   {
     "id": 502,
     "Titre": "Les Nuits de la lecture",
-    "Catégorie": "Animation",
+    "Catégorie": "Evènement",
     "Localisation": "Médiathèque Maurice-Genevoix",
     "Date_Debut": "2027-01-22",
     "Date_Fin": "2027-01-22",
@@ -9955,36 +9955,6 @@
     "Animateurs_Biblio": [
       "L",
       "Teffe Cécile"
-    ],
-    "Besoin_RH": 2,
-    "Section_Requise": "",
-    "Creneau_RH": "",
-    "Impact_SP": false,
-    "Statut_RH": "",
-    "Commentaire_RH": ""
-  },
-  {
-    "id": 503,
-    "Titre": "Laissez-vous conter spécial Graine de lecteur",
-    "Catégorie": "Lecture spectacle",
-    "Localisation": "Médiathèque Maurice-Genevoix, espace Jeunesse",
-    "Date_Debut": "2027-01-27",
-    "Date_Fin": "2027-01-27",
-    "Description": "Venez écouter des histoires pour enfants à partir de 3 ans, sur le thème des cabanes, en lien avec Graine de lecteur 2027 !",
-    "Heure": "10h30",
-    "Durée": "30 min",
-    "Public_cible": "A partir de 3 ans",
-    "Ville": "",
-    "URL_de_l_image": "https://www.blois.fr/sites/default/files/styles/max_290/public/agenda/Gemini_Generated_Image_hk9zbshk9zbshk9z.png?itok=OqPBJh2T",
-    "Lien": "",
-    "Reservation": "FALSE",
-    "Agents_Prevus": [
-      "L",
-      "Boulanger Mathilde"
-    ],
-    "Animateurs_Biblio": [
-      "L",
-      "Boulanger Mathilde"
     ],
     "Besoin_RH": 2,
     "Section_Requise": "",
