@@ -10656,6 +10656,38 @@
     "Commentaire_RH": ""
   },
   {
+    "id": 553,
+    "Titre": "La Cour",
+    "Catégorie": "Concert",
+    "Localisation": "Bibliothèque Abbé-Grégoire, espace Musique, Cinéma et Jeux vidéo",
+    "Date_Debut": "2027-03-06",
+    "Date_Fin": "2027-03-06",
+    "Description": "les deux femmes interprètent tantôt des pièces lyriques tantôt des chansons traditionnelles et populaires, alternant piano, harmonium et percussions pour soutenir leurs deux voix.\nLa mise en scène à la fois élégante et décalée et leurs interludes désinvoltes, viennent ajouter la touche d’humour à l’exigence qu’impose le choix de leur répertoire.\nÀ travers ce set atypique, La Cour nous séduit et nous embarque dans un voyage entre volupté et sourires. (ex membres du groupe Bacchantes)",
+    "Heure": "15h",
+    "Durée": "45 min",
+    "Public_cible": "Tout public",
+    "Ville": "",
+    "URL_de_l_image": "",
+    "Lien": "",
+    "Reservation": "TRUE",
+    "Agents_Prevus": [
+      "L",
+      "Mathias HUBERT",
+      "Matthieu FROGER"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "Mathias HUBERT",
+      "Matthieu FROGER"
+    ],
+    "Besoin_RH": 3,
+    "Section_Requise": "",
+    "Creneau_RH": "",
+    "Impact_SP": false,
+    "Statut_RH": "",
+    "Commentaire_RH": ""
+  },
+  {
     "id": 523,
     "Titre": "Je lis avec Plume",
     "Catégorie": "Lecture spectacle",
