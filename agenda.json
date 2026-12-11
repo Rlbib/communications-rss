@@ -9191,18 +9191,16 @@
     "Agents_Prevus": [
       "L",
       "Basire Céline",
-      "Clouet Nadine",
       "Pinto Mylène",
       "Boulanger Mathilde"
     ],
     "Animateurs_Biblio": [
       "L",
       "Basire Céline",
-      "Clouet Nadine",
       "Pinto Mylène",
       "Boulanger Mathilde"
     ],
-    "Besoin_RH": 5,
+    "Besoin_RH": 4,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
