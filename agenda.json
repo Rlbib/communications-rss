@@ -9074,7 +9074,7 @@
   {
     "id": 460,
     "Titre": "1 smartphone 1 question",
-    "Catégorie": "Atelier",
+    "Catégorie": "Initiation informatique",
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2026-12-16",
     "Date_Fin": "2026-12-16",
@@ -9372,7 +9372,7 @@
   {
     "id": 486,
     "Titre": "1 smartphone 1 question",
-    "Catégorie": "Atelier",
+    "Catégorie": "Initiation informatique",
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-01-06",
     "Date_Fin": "2027-01-06",
@@ -9600,9 +9600,15 @@
     "URL_de_l_image": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/basicfilesdownload.ashx?repositoryId=1&itemId=11263",
     "Lien": "",
     "Reservation": "FALSE",
-    "Agents_Prevus": [],
-    "Animateurs_Biblio": [],
-    "Besoin_RH": 1,
+    "Agents_Prevus": [
+      "L",
+      "christine minot"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "christine minot"
+    ],
+    "Besoin_RH": 2,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
@@ -9750,6 +9756,30 @@
     "Commentaire_RH": ""
   },
   {
+    "id": 544,
+    "Titre": "Cabane",
+    "Catégorie": "Exposition",
+    "Localisation": "Médiathèque Maurice-Genevoix",
+    "Date_Debut": "2027-01-19",
+    "Date_Fin": "2027-03-06",
+    "Description": "Cabane de Pauline Torregrossa et Virginie Ronteix\nL’océan a déposé des bois flottés sur la plage. Ils ont tant voyagé qu’ils sont devenus très doux. Ce matin, des enfants les ont ramassés. Ils ont aussi trouvé des branches avec de belles feuilles de noisetiers argentées.",
+    "Heure": "",
+    "Durée": "",
+    "Public_cible": "Tout public",
+    "Ville": "",
+    "URL_de_l_image": "https://fichiers.numerique.gouv.fr/media/preview/item/bcff6627-66fe-4623-a17b-237ebda4ab00/cabane.jpg",
+    "Lien": "",
+    "Reservation": "FALSE",
+    "Agents_Prevus": [],
+    "Animateurs_Biblio": [],
+    "Besoin_RH": 1,
+    "Section_Requise": "",
+    "Creneau_RH": "",
+    "Impact_SP": false,
+    "Statut_RH": "",
+    "Commentaire_RH": ""
+  },
+  {
     "id": 438,
     "Titre": "Atelier loisirs créatifs",
     "Catégorie": "Atelier",
@@ -9776,7 +9806,7 @@
   {
     "id": 501,
     "Titre": "1 smartphone 1 question",
-    "Catégorie": "Atelier",
+    "Catégorie": "Initiation informatique",
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-01-20",
     "Date_Fin": "2027-01-20",
@@ -9962,6 +9992,36 @@
     "Commentaire_RH": ""
   },
   {
+    "id": 503,
+    "Titre": "Laissez-vous conter spécial Graine de lecteur",
+    "Catégorie": "Lecture spectacle",
+    "Localisation": "Médiathèque Maurice-Genevoix, espace Jeunesse",
+    "Date_Debut": "2027-01-27",
+    "Date_Fin": "2027-01-27",
+    "Description": "Venez écouter des histoires pour enfants à partir de 3 ans, sur le thème des cabanes, en lien avec Graine de lecteur 2027 !",
+    "Heure": "10h30",
+    "Durée": "30 min",
+    "Public_cible": "A partir de 3 ans",
+    "Ville": "",
+    "URL_de_l_image": "https://fichiers.numerique.gouv.fr/media/preview/item/2995fc81-0169-470f-90af-b8f48c8b5f5c/graine_lecteur.jpg",
+    "Lien": "",
+    "Reservation": "FALSE",
+    "Agents_Prevus": [
+      "L",
+      "Boulanger Mathilde"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "Boulanger Mathilde"
+    ],
+    "Besoin_RH": 2,
+    "Section_Requise": "",
+    "Creneau_RH": "",
+    "Impact_SP": false,
+    "Statut_RH": "",
+    "Commentaire_RH": ""
+  },
+  {
     "id": 520,
     "Titre": "Je lis avec Plume",
     "Catégorie": "Lecture spectacle",
@@ -9976,9 +10036,15 @@
     "URL_de_l_image": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/basicfilesdownload.ashx?repositoryId=1&itemId=11263",
     "Lien": "",
     "Reservation": "FALSE",
-    "Agents_Prevus": [],
-    "Animateurs_Biblio": [],
-    "Besoin_RH": 1,
+    "Agents_Prevus": [
+      "L",
+      "christine minot"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "christine minot"
+    ],
+    "Besoin_RH": 2,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
@@ -10066,7 +10132,7 @@
   {
     "id": 488,
     "Titre": "1 smartphone 1 question",
-    "Catégorie": "Atelier",
+    "Catégorie": "Initiation informatique",
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-02-03",
     "Date_Fin": "2027-02-03",
@@ -10124,7 +10190,7 @@
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-02-04",
     "Date_Fin": "2027-02-04",
-    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier",
+    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier\nMentionner Réservation auprès d'Ikram au 07.71.78.94.62",
     "Heure": "9h30",
     "Durée": "2h30",
     "Public_cible": "Public adulte",
@@ -10282,9 +10348,15 @@
     "URL_de_l_image": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/basicfilesdownload.ashx?repositoryId=1&itemId=11263",
     "Lien": "",
     "Reservation": "FALSE",
-    "Agents_Prevus": [],
-    "Animateurs_Biblio": [],
-    "Besoin_RH": 1,
+    "Agents_Prevus": [
+      "L",
+      "Minot Christine"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "Minot Christine"
+    ],
+    "Besoin_RH": 2,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
@@ -10298,7 +10370,7 @@
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-02-11",
     "Date_Fin": "2027-02-11",
-    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier",
+    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier\nRéservation auprès d'Ikram au 07.71.78.94.62",
     "Heure": "9h30",
     "Durée": "2h30",
     "Public_cible": "Public adulte",
@@ -10452,7 +10524,7 @@
   {
     "id": 489,
     "Titre": "1 smartphone 1 question",
-    "Catégorie": "Atelier",
+    "Catégorie": "Initiation informatique",
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-02-17",
     "Date_Fin": "2027-02-17",
@@ -10486,7 +10558,7 @@
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-02-18",
     "Date_Fin": "2027-02-18",
-    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier",
+    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier\nRéservation auprès d'Ikram au 07.71.78.94.62",
     "Heure": "9h30",
     "Durée": "2h30",
     "Public_cible": "Public adulte",
@@ -10566,9 +10638,15 @@
     "URL_de_l_image": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/basicfilesdownload.ashx?repositoryId=1&itemId=11263",
     "Lien": "",
     "Reservation": "FALSE",
-    "Agents_Prevus": [],
-    "Animateurs_Biblio": [],
-    "Besoin_RH": 1,
+    "Agents_Prevus": [
+      "L",
+      "Minot Christine"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "Minot Christine"
+    ],
+    "Besoin_RH": 2,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
@@ -10612,7 +10690,7 @@
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-02-25",
     "Date_Fin": "2027-02-25",
-    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier",
+    "Description": "Cet atelier est proposé par le CRIA 41 (Centre Ressources Illettrisme Analphabétisme) et s’adresse aux débutants sur le support numérique.  Il vous permettra d’apprendre à utiliser un ordinateur ou une tablette. Venez avec vos questions, nous y répondrons ! Vous pouvez également apporter votre matériel portable. 2 ateliers d'1h, 5 places par atelier\nRéservation auprès d'Ikram au 07.71.78.94.62",
     "Heure": "9h30",
     "Durée": "2h30",
     "Public_cible": "Public adulte",
@@ -10728,9 +10806,15 @@
     "URL_de_l_image": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/basicfilesdownload.ashx?repositoryId=1&itemId=11243",
     "Lien": "",
     "Reservation": "FALSE",
-    "Agents_Prevus": [],
-    "Animateurs_Biblio": [],
-    "Besoin_RH": 1,
+    "Agents_Prevus": [
+      "L",
+      "Minot Christine"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "Minot Christine"
+    ],
+    "Besoin_RH": 2,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
