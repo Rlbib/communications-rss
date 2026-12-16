@@ -9742,15 +9742,13 @@
     "Reservation": "FALSE",
     "Agents_Prevus": [
       "L",
-      "Cloux Isabelle",
       "Sergent Marie Virginie"
     ],
     "Animateurs_Biblio": [
       "L",
-      "Cloux Isabelle",
       "Sergent Marie Virginie"
     ],
-    "Besoin_RH": 3,
+    "Besoin_RH": 2,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
