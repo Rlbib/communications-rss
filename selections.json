@@ -232,5 +232,1436 @@
         "order": 99
       }
     ]
+  },
+  "climat": {
+    "targetEventId": "0",
+    "tag": "📖 Sélection Thématique",
+    "tagColor": "#e11d48",
+    "title": "Génération climat",
+    "subtitle": "",
+    "quote": "",
+    "location": "Toutes médiathèques",
+    "items": [
+      {
+        "id_notice": "530010",
+        "title": "CAHIERS FRANÇAIS. AUTOMOBILE : LE GRAND VIRAGE. 454, CAHIERS FRANÇAI...",
+        "author": "La Documentation française, 2026",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/kleuyav36T-Gcee8PfzoTg2/978-2-11-174362-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/530010",
+        "order": 99
+      },
+      {
+        "id_notice": "203051",
+        "title": "JE FERME LE ROBINET POUR ÉCONOMISER L'EAU",
+        "author": "Gombert, Jean-René",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/d56Jc37dGB_NYdK7Pm459w2/2-84455-088-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/203051",
+        "order": 99
+      },
+      {
+        "id_notice": "208572",
+        "title": "JE TRIE LES DÉCHETS POUR LES RECYCLER",
+        "author": "Gombert, Jean-René",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/5A7Nu5i0cE2pwYfQudhpmg2/2-84455-093-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/208572",
+        "order": 99
+      },
+      {
+        "id_notice": "207369",
+        "title": "TOBIE LOLNESS. LA VIE SUSPENDUE [1]",
+        "author": "Fombelle, Timothée de",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/h3PzZ1I-uT-mH1gPltuV8A2/2-07-057181-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/207369",
+        "order": 99
+      },
+      {
+        "id_notice": "208462",
+        "title": "CABINE COMMUNE",
+        "author": "Bertholon, Delphine",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/phsLevtqOZaWyttPnMGqhQ2/978-2-7096-2898-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/208462",
+        "order": 99
+      },
+      {
+        "id_notice": "226407",
+        "title": "UNE VÉRITÉ QUI DÉRANGE : AVERTISSEMENT GÉNÉRAL",
+        "author": "Guggenheim, Davis",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://bibliotheques.agglopolys.fr/ui/skins/default/ermes-front/images/General/DocType/AUVI_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/226407",
+        "order": 99
+      },
+      {
+        "id_notice": "233989",
+        "title": "LES GHETTOS DU GOTHA : COMMENT LA BOURGEOISIE DÉFE...",
+        "author": "Pinçon, Michel",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/jbqRApKzjmpvLLvAIYHm9g2/978-2-02-088920-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/233989",
+        "order": 99
+      },
+      {
+        "id_notice": "226439",
+        "title": "WE FEED THE WORLD : LE MARCHÉ DE LA FAIM",
+        "author": "Wagenhofer, Erwin",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://bibliotheques.agglopolys.fr/ui/skins/default/ermes-front/images/General/DocType/AUVI_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/226439",
+        "order": 99
+      },
+      {
+        "id_notice": "247264",
+        "title": "BONHEUR NATIONAL BRUT",
+        "author": "Blondel, Sandra",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://bibliotheques.agglopolys.fr/ui/skins/default/ermes-front/images/General/DocType/AUVI_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/247264",
+        "order": 99
+      },
+      {
+        "id_notice": "251059",
+        "title": "CÉLESTE, MA PLANÈTE",
+        "author": "Fombelle, Timothée de",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/l7-6vNY8RKx010Jla_xwug2/978-2-07-062324-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/251059",
+        "order": 99
+      },
+      {
+        "id_notice": "252120",
+        "title": "MAINTENANT QUE TU SAIS",
+        "author": "Crausaz, Anne",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/86UujZdFJqUlUnS-vypSZw2/978-2-35289-066-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/252120",
+        "order": 99
+      },
+      {
+        "id_notice": "317710",
+        "title": "ARCHITECTURE ÉCOLOGIQUE",
+        "author": "Uffelen, Chris van",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/1YbxpIA8hMsIHC3hB34nXA2/978-2-85088-333-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/317710",
+        "order": 99
+      },
+      {
+        "id_notice": "313197",
+        "title": "L'ÉCOLOGIE",
+        "author": "Ledu, Stéphanie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/Sh0-3YF5mjMDAWB-pMlUUg2/978-2-7459-4788-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/313197",
+        "order": 99
+      },
+      {
+        "id_notice": "313299",
+        "title": "DANS LA FORÊT DU PARESSEUX",
+        "author": "Boisrobert, Anouck",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/r986pZAF0-VrRqq6q4kz_A2/978-2-35851-052-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/313299",
+        "order": 99
+      },
+      {
+        "id_notice": "318566",
+        "title": "PLASTIC PLANET",
+        "author": "Boote, Werner",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://bibliotheques.agglopolys.fr/ui/skins/default/ermes-front/images/General/DocType/AUVI_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/318566",
+        "order": 99
+      },
+      {
+        "id_notice": "342046",
+        "title": "L'ÎLE DU LOUP : FABLE ÉCOLOGIQUE",
+        "author": "Godkin, Celia",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/xLdJaAz1HAaDiynpYJvuBA2/978-2-211-20926-7/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/342046",
+        "order": 99
+      },
+      {
+        "id_notice": "353957",
+        "title": "PARIS : QUINZE PROMENADES SOCIOLOGIQUES",
+        "author": "Pinçon, Michel",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/9wG_A_j1eFQCI43Vx9PA-Q2/978-2-228-90913-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/353957",
+        "order": 99
+      },
+      {
+        "id_notice": "383393",
+        "title": "POLLUTING PARADISE",
+        "author": "Akin, Fatih",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "http://www.adav-assoc.com/4DACTION/GetImage/174792",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/383393",
+        "order": 99
+      },
+      {
+        "id_notice": "398311",
+        "title": "NOTRE MONDE",
+        "author": "Lacoste, Thomas",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "http://www.adav-assoc.com/4DACTION/GetImage/175858",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/398311",
+        "order": 99
+      },
+      {
+        "id_notice": "359261",
+        "title": "ELYSIUM",
+        "author": "Blomkamp, Neill",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "http://www.adav-assoc.com/4DACTION/GetImage/178165",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/359261",
+        "order": 99
+      },
+      {
+        "id_notice": "363483",
+        "title": "LE PRINTEMPS D'UN PÊCHEUR : RÉCITS",
+        "author": "Haig-Brown, Roderick",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/XCbcbqsaRU1edjKMlX9cog2/978-2-35178-070-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/363483",
+        "order": 99
+      },
+      {
+        "id_notice": "409488",
+        "title": "PORTRAITS D'UN MONDE ÉBRANLÉ PAR LE CHANGEMENT CLI...",
+        "author": "Le Monde",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/w-vbAZIsD6FAV9wx8YtK-Q2/978-2-36672-106-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/409488",
+        "order": 99
+      },
+      {
+        "id_notice": "411571",
+        "title": "LE GRAND MÉNAGE",
+        "author": "Gravett, Emily",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/va9J4GXu8LT0RJO-cNNL4g2/978-2-87767-905-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/411571",
+        "order": 99
+      },
+      {
+        "id_notice": "415562",
+        "title": "LES PRÉDATEURS AU POUVOIR : MAIN BASSE SUR NOTRE A...",
+        "author": "Pinçon, Michel",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/rKfQGFeGb6j63Q3taKpp3A2/978-2-84597-585-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/415562",
+        "order": 99
+      },
+      {
+        "id_notice": "417271",
+        "title": "LA NATURE EN DANGER",
+        "author": "Callery, Sean",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/BOiuPgDy6hpFkWFSRKaOYA2/978-2-09-255752-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/417271",
+        "order": 99
+      },
+      {
+        "id_notice": "428507",
+        "title": "POURQUOI LES RICHES SONT-ILS DE PLUS EN PLUS RICHE...",
+        "author": "Pinçon-Charlot, Monique",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/GpHld0GYN7g9mDcQpi_1Nw2/978-2-36012-101-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/428507",
+        "order": 99
+      },
+      {
+        "id_notice": "426041",
+        "title": "L'ÉVEIL DE LA PERMACULTURE",
+        "author": "Bellay, Adrien",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/adav/web_img/820/0000000247820.jpg",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/426041",
+        "order": 99
+      },
+      {
+        "id_notice": "426045",
+        "title": "REQUIEM POUR LE RÊVE AMÉRICAIN",
+        "author": "Hutchison, Peter",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "http://www.adav-assoc.com/4DACTION/GetImage/248580",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/426045",
+        "order": 99
+      },
+      {
+        "id_notice": "430524",
+        "title": "TOUT LE MONDE EN A UN, SAUF MOI ! : LIBÉRER NOS EN...",
+        "author": "Halfon, Valérie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/LmYOM_x56QOYRJjhMg7f9Q2/978-2-226-43938-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/430524",
+        "order": 99
+      },
+      {
+        "id_notice": "428688",
+        "title": "PETIT MANUEL DE RÉSISTANCE CONTEMPORAINE : RÉCITS ...",
+        "author": "Dion, Cyril",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/nVk3xLHk6zIOIxum4zGWoA2/978-2-330-10144-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/428688",
+        "order": 99
+      },
+      {
+        "id_notice": "429268",
+        "title": "DOGGERLAND : ROMAN",
+        "author": "Filhol, Élisabeth",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/5tqYPMk49joBjcNHI3vGuw2/978-2-8180-4625-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/429268",
+        "order": 99
+      },
+      {
+        "id_notice": "430256",
+        "title": "LE PRÉSIDENT DES ULTRA-RICHES : CHRONIQUE DU MÉPRI...",
+        "author": "Pinçon-Charlot, Monique",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/aZ_beTDXp_KPe_yl6gZtBA2/978-2-35522-128-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/430256",
+        "order": 99
+      },
+      {
+        "id_notice": "430346",
+        "title": "30 JOURS SANS DÉCHETS (OU PLUS...)",
+        "author": "Rigal-Goulard, Sophie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/0Eu1Fqob5lElmKm1q5PuDA2/978-2-7002-7362-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/430346",
+        "order": 99
+      },
+      {
+        "id_notice": "437719",
+        "title": "L'ODYSSÉE DES RIVIÈRES : UN ÉCOSYSTÈME AQUATIQUE",
+        "author": "Dumont-Le Cornec, Elisabeth",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/NFxMPO3C0VcIK41gpsEXDw2/978-2-35263-232-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/437719",
+        "order": 99
+      },
+      {
+        "id_notice": "432279",
+        "title": "DEMAIN, IL FERA BEAU",
+        "author": "Eve, Rosie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ARMXS5AQqLtfre-yIxRSOw2/978-2-37801-124-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/432279",
+        "order": 99
+      },
+      {
+        "id_notice": "433341",
+        "title": "SUR MON ÎLE",
+        "author": "Lee, Myung-Ae",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/HBGnWRpSFvP7cRGA1oumzg2/978-2-7324-9056-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/433341",
+        "order": 99
+      },
+      {
+        "id_notice": "434733",
+        "title": "AMAZONIA : ROMAN",
+        "author": "Deville, Patrick",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ZFbimYWRXZC5Rc7M9WB4uw2/978-2-02-124750-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/434733",
+        "order": 99
+      },
+      {
+        "id_notice": "434764",
+        "title": "CAPITAL ET IDÉOLOGIE",
+        "author": "Piketty, Thomas",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/IOQ7K2kBPiEjQXfVT-ttzQ2/978-2-02-133804-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/434764",
+        "order": 99
+      },
+      {
+        "id_notice": "437739",
+        "title": "IL Y AVAIT UNE MAISON",
+        "author": "Nessmann, Philippe",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/qouqD5fGICzoF57SGBh3jQ2/978-2-491231-00-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/437739",
+        "order": 99
+      },
+      {
+        "id_notice": "444321",
+        "title": "GRETA CHANGE LE MONDE",
+        "author": "Cinque, Gabriella",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/tPxTZpWqQX-KrJIZ2zZ8wA2/978-2-37731-408-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/444321",
+        "order": 99
+      },
+      {
+        "id_notice": "440220",
+        "title": "BLACK FRIDAY : NOUVELLES",
+        "author": "Léon, Christophe",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/up8-Zp2uUeDBIrJipdP8KQ2/979-10-96935-47-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/440220",
+        "order": 99
+      },
+      {
+        "id_notice": "439761",
+        "title": "SAFARI",
+        "author": "Seidl, Ulrich",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/256351",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/439761",
+        "order": 99
+      },
+      {
+        "id_notice": "440316",
+        "title": "L'ART D'HABITER LA TERRE : LA VISION BIORÉGIONALE",
+        "author": "Sale, Kirkpatrick",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/U7LbRFv4HJky6NIhM3feLg2/978-2-918490-94-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/440316",
+        "order": 99
+      },
+      {
+        "id_notice": "437431",
+        "title": "LA MAISON QUI FLEURIT",
+        "author": "Yoon, Kang-mi",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ToYN1jdWvMvSn1Jhq_V-3Q2/978-2-35504-585-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/437431",
+        "order": 99
+      },
+      {
+        "id_notice": "444322",
+        "title": "ALORS, IL PLANTA UNE FORÊT : L'HISTOIRE VRAIE DE J...",
+        "author": "Gholz, Sophia M.",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ccw5afABsFyibXvQCEStnQ2/978-2-490506-14-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/444322",
+        "order": 99
+      },
+      {
+        "id_notice": "441733",
+        "title": "AGIR POUR LA BIODIVERSITÉ TOUT AUTOUR DE VOUS : CH...",
+        "author": "Noblet, Jean-François",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/YjtIBkd6YVFQMAdi653R7g2/978-2-36672-178-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/441733",
+        "order": 99
+      },
+      {
+        "id_notice": "442305",
+        "title": "CHUT...!",
+        "author": "Guillon, Alain",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/259785",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/442305",
+        "order": 99
+      },
+      {
+        "id_notice": "443733",
+        "title": "GREEN TEAM. OBJECTIF ZÉRO DÉCHET [1]",
+        "author": "Karinka",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/Ps93KMxWW0ppF4L67RVu2w2/978-2-38075-055-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/443733",
+        "order": 99
+      },
+      {
+        "id_notice": "444419",
+        "title": "#LES BELLES VERTES. SAUVONS LES OCÉANS ! [1]",
+        "author": "Nicoloff, Loïc",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/wGck0DUNxIMa6Fjx_606JQ2/978-2-8222-3080-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/444419",
+        "order": 99
+      },
+      {
+        "id_notice": "444937",
+        "title": "PLANÈTE SANS PLASTIQUE",
+        "author": "Layton, Neal",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/guBTXwyt0mvzBRdJIhGXbA2/978-2-324-02593-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/444937",
+        "order": 99
+      },
+      {
+        "id_notice": "445540",
+        "title": "P'TIT LOUP SAUVE LA PLANÈTE",
+        "author": "Lallemand, Orianne",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/XOHvWS3g0qvsB_wgZxaoQQ2/978-2-7338-8323-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/445540",
+        "order": 99
+      },
+      {
+        "id_notice": "446647",
+        "title": "A L'AUBE DE LA 6E EXTINCTION : COMMENT HABITER LA ...",
+        "author": "David, Bruno",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/45OKXqAHzYdQYLVmU-iiJg2/978-2-246-82012-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/446647",
+        "order": 99
+      },
+      {
+        "id_notice": "447806",
+        "title": "MIMIE MARMOTTE. LA COLLECTION DE GRAINES",
+        "author": "Elschner, Géraldine",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/0NbcdDD5ccJszsYnnxo8RQ2/978-2-84455-615-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/447806",
+        "order": 99
+      },
+      {
+        "id_notice": "448797",
+        "title": "LA RÉVOLTE",
+        "author": "Lima, Eduarda",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/gjV4JBF66oko-MbttAC_lg2/978-2-88908-541-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/448797",
+        "order": 99
+      },
+      {
+        "id_notice": "448805",
+        "title": "AU N 7 DE LA RUE VERFEUILLE",
+        "author": "Patton, Julia",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/Uh_znEbYsFf_AvpuY-14WQ2/978-2-36808-832-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/448805",
+        "order": 99
+      },
+      {
+        "id_notice": "449267",
+        "title": "LA FABRIQUE DE L'IGNORANCE",
+        "author": "Cuvelier, Franck",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/266846",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/449267",
+        "order": 99
+      },
+      {
+        "id_notice": "450224",
+        "title": "L'ÉQUILIBRE DU JARDINIER : RENOUER AVEC LA NATURE ...",
+        "author": "Stuart-Smith, Sue",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/XrswWQcdHuDDdsowWX7iZw2/978-2-226-45749-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/450224",
+        "order": 99
+      },
+      {
+        "id_notice": "448620",
+        "title": "CYRIL CONTRE GOLIATH",
+        "author": "Bornot, Thomas",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/266061",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/448620",
+        "order": 99
+      },
+      {
+        "id_notice": "452908",
+        "title": "UNE BRÈVE HISTOIRE DE L'ÉGALITÉ",
+        "author": "Piketty, Thomas",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/0yjPB_bk6B8yHKLkjTxfuA2/978-2-02-148597-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/452908",
+        "order": 99
+      },
+      {
+        "id_notice": "454452",
+        "title": "ALICE LERISQUE : SUPER EXPLORATRICE. MISSION ANTARCTIQUE [2]",
+        "author": "Bell, Jennifer",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/zboqhxf9hOB-ZJ-wgbx3Wg2/978-2-226-45109-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/454452",
+        "order": 99
+      },
+      {
+        "id_notice": "454484",
+        "title": "RAPPROCHE-TOI",
+        "author": "Flouw, Benjamin",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/oMBOJ4gJGx4W9_DGXyJxOg2/979-10-352-0470-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/454484",
+        "order": 99
+      },
+      {
+        "id_notice": "454519",
+        "title": "LA GRANDE CHORALE DU MONDE",
+        "author": "Morpurgo, Michael",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/qcu27BV0nir5k-OeHe2M2g2/978-2-37888-099-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/454519",
+        "order": 99
+      },
+      {
+        "id_notice": "455194",
+        "title": "LES CRISES DU LOGEMENT",
+        "author": "Driant, Jean-Claude",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/UhcYoNGVBmfcKxquDQvLdw2/978-2-13-080061-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/455194",
+        "order": 99
+      },
+      {
+        "id_notice": "455462",
+        "title": "LE CONSUMÉRISME À TRAVERS SES OBJETS : GOBELETS, V...",
+        "author": "Guien, Jeanne",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/5LOdgjmrjcUAC5vV5XN6ag2/979-10-97088-42-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/455462",
+        "order": 99
+      },
+      {
+        "id_notice": "455692",
+        "title": "INDICE DES FEUX",
+        "author": "Desjardins, Antoine",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/6EBlt3k_QD2qJfZUaaSrRA2/978-2-924898-87-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/455692",
+        "order": 99
+      },
+      {
+        "id_notice": "483437",
+        "title": "SERVIR LES RICHES : LES DOMESTIQUES CHEZ LES GRAND...",
+        "author": "Delpierre, Alizée",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/-RVyneV2DV0wIjk1cI-cUA2/978-2-348-06902-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/483437",
+        "order": 99
+      },
+      {
+        "id_notice": "456504",
+        "title": "CLIMAT, CRISES : LE PLAN DE TRANSFORMATION DE L'ÉC...",
+        "author": "Jancovici, Jean-Marc",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/aUQS0Yjkh3Qyfj7i5MYamQ2/978-2-7381-5426-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/456504",
+        "order": 99
+      },
+      {
+        "id_notice": "456787",
+        "title": "TENDRE VERS LA SOBRIÉTÉ NUMÉRIQUE",
+        "author": "Bordage, Frédéric",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/7OtGjOzHPS8qqETtFWHATg2/978-2-330-10928-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/456787",
+        "order": 99
+      },
+      {
+        "id_notice": "458356",
+        "title": "LES COMMUNS",
+        "author": "Jourdain, Edouard",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/t1lH-E9WQoDTnIpJB7SneA2/978-2-7154-0528-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/458356",
+        "order": 99
+      },
+      {
+        "id_notice": "458691",
+        "title": "OBLIK : L'INFO GRAPHIQUE. OBLIK : L'INFO GRAPHIQUE. . 6, UN POGNON DE DINGUE...",
+        "author": "Alternatives économiques, 2021",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/9uznMtjKRk51zIWsMK7E3Q2/978-2-35240-292-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/458691",
+        "order": 99
+      },
+      {
+        "id_notice": "459208",
+        "title": "UNE BOUTEILLE DANS L'OCÉAN",
+        "author": "Friman, Mathias",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/PWB7rj_mFN1YmfLMXXvuBg2/979-10-235-1652-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/459208",
+        "order": 99
+      },
+      {
+        "id_notice": "459631",
+        "title": "LA FAMILLE BELLE-ETOILE. A L'ABORDAGE DE LA BRETAGNE !",
+        "author": "Paris, Mathilde",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/WCW8O51JgcguRmawFcsNZw2/978-2-401-08360-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/459631",
+        "order": 99
+      },
+      {
+        "id_notice": "459654",
+        "title": "L'AUBE EST BLEUE SUR MARS",
+        "author": "Hinckel, Florence",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/wD-rZpDa346OV_Z8aN1WOA2/978-2-09-249436-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/459654",
+        "order": 99
+      },
+      {
+        "id_notice": "483307",
+        "title": "LA MAISON DE MARIUS",
+        "author": "Dain Belmont, Olivier",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/76RyL5rj6_f9pSlzGK8jqg2/978-2-37731-859-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/483307",
+        "order": 99
+      },
+      {
+        "id_notice": "483472",
+        "title": "LE GRAND MÉNAGE DE PETIT CRABE",
+        "author": "Bowles, Paula",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/_c_Q8vzY3mX3cR62DBfMfw2/978-2-38322-021-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/483472",
+        "order": 99
+      },
+      {
+        "id_notice": "491606",
+        "title": "ARCHITECTURES LOW-TECH : SOBRIÉTÉ ET RÉSILIENCE",
+        "author": "Marry, Solène",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/dIzc4qvYm5BDhWaPgRqV9A2/978-2-86364-391-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/491606",
+        "order": 99
+      },
+      {
+        "id_notice": "484246",
+        "title": "HISTOIRE MONDIALE DES RICHES",
+        "author": "Almeida, Fabrice d'",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/Rf7k9gD55FO6Je6_Ynrr8w2/978-2-259-31164-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/484246",
+        "order": 99
+      },
+      {
+        "id_notice": "485319",
+        "title": "QUESTIONS INTERNATIONALES. GÉOPOLITIQUE DES MATIÈRES PREMIÈRES",
+        "author": "La Documentation française, 2023 (Questions internationales)",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/wJxaNYMYJ3eNXpQwLlgIdg2/3303331601173/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/485319",
+        "order": 99
+      },
+      {
+        "id_notice": "494191",
+        "title": "SLOW TOURISME EN EUROPE : PLUS DE 200 DESTINATIONS...",
+        "author": "Larousse, 2023",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/AqYUeZI1cnNI1qKoDnmC4g2/978-2-03-605456-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/494191",
+        "order": 99
+      },
+      {
+        "id_notice": "486671",
+        "title": "RECYCLAGE : LE GRAND ENFUMAGE : COMMENT L'ÉCONOMIE...",
+        "author": "Berlingen, Flore",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ViqwQl_yWMarrxqOd14iOw2/978-2-37425-317-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/486671",
+        "order": 99
+      },
+      {
+        "id_notice": "488072",
+        "title": "ATLAS DES INÉGALITÉS : LES FRANÇAIS FACE À LA CRIS...",
+        "author": "Le Bras, Hervé",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ULsAaOAkk2UfCkvv5EaF4w2/978-2-08-041485-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/488072",
+        "order": 99
+      },
+      {
+        "id_notice": "488602",
+        "title": "LE SOIN DES CHOSES : POLITIQUES DE LA MAINTENANCE",
+        "author": "Denis, Jérôme",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/dPTp1s1d8PAWm0doY-CzGg2/978-2-348-06483-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/488602",
+        "order": 99
+      },
+      {
+        "id_notice": "489118",
+        "title": "FIN DU MONDE ET PETITS FOURS : LES ULTRAS-RICHES F...",
+        "author": "Morena, Edouard",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/mKA2x89i-5sHVH17kQhKkw2/978-2-348-07455-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/489118",
+        "order": 99
+      },
+      {
+        "id_notice": "489231",
+        "title": "MIEUX AVEC MOINS",
+        "author": "Madec, Philippe",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/FhxNpdi3SLK9kIQw0PA1nQ2/978-2-491546-10-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/489231",
+        "order": 99
+      },
+      {
+        "id_notice": "490917",
+        "title": "QUESTIONS INTERNATIONALES. LES INÉGALITÉS DANS LE MONDE. 121, , 121",
+        "author": "Gaulard, Mylène",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/aAzOqASC7gL5UKBTUkLhXg2/978-2-11-157782-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/490917",
+        "order": 99
+      },
+      {
+        "id_notice": "490815",
+        "title": "DEMAIN, C'EST NOUS : PLAIDOYER POUR L'ÉDUCATION AU...",
+        "author": "Bernard, François",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/hxGGsM3ClQqEzr2q47aAeg2/978-2-493594-18-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/490815",
+        "order": 99
+      },
+      {
+        "id_notice": "491703",
+        "title": "VOYAGE AU COEUR DE LA MOBILITÉ",
+        "author": "Mallet, Thierry",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/CyHpg8lVW8csu1MmJ5A8tQ2/978-2-7491-7314-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/491703",
+        "order": 99
+      },
+      {
+        "id_notice": "491049",
+        "title": "LA (TRÈS) GRANDE ÉVASION",
+        "author": "Kergoat, Yannick",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/280963",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/491049",
+        "order": 99
+      },
+      {
+        "id_notice": "491688",
+        "title": "EXTENSION DU DOMAINE DU CAPITAL : NOTES SUR LE NÉO...",
+        "author": "Michéa, Jean-Claude",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/DNnfaEtpqYOa_oyAWG-sIA2/978-2-226-48733-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/491688",
+        "order": 99
+      },
+      {
+        "id_notice": "492306",
+        "title": "OURS, BALEINE ET NOUS",
+        "author": "Roger, Cécile Elma",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/2qydyDfFO_xgrT3hv79wBg2/978-2-491011-23-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/492306",
+        "order": 99
+      },
+      {
+        "id_notice": "492363",
+        "title": "C'EST QUOI ÇA ?",
+        "author": "Saudo, Coralie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/QJZFNgYxeUlubEaEaA6n4w2/978-2-211-33069-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/492363",
+        "order": 99
+      },
+      {
+        "id_notice": "493074",
+        "title": "LE TEMPS DES OGRES",
+        "author": "Montmoulineix, Michelle",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/IvC_fczxO2K6yxQCNvPPRA2/978-2-330-18249-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/493074",
+        "order": 99
+      },
+      {
+        "id_notice": "493618",
+        "title": "POLITIQUES DE SOBRIÉTÉ",
+        "author": "Villalba, Bruno",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/B26S0Ml2XjALhduDQJ2ERQ2/978-2-7465-2521-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/493618",
+        "order": 99
+      },
+      {
+        "id_notice": "493701",
+        "title": "EGALUS : LE PETIT HÉRISSON ET LA GRANDE FORÊT",
+        "author": "Tolman, Marije",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/l9T6JagWQHovqs6PQrO6Gw2/978-2-226-48384-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/493701",
+        "order": 99
+      },
+      {
+        "id_notice": "494100",
+        "title": "L'EAU : FAKE OR NOT?",
+        "author": "Descollonges, Charlène",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/bANh8RtSw_ut2ULb2fBJCw2/979-10-301-0481-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/494100",
+        "order": 99
+      },
+      {
+        "id_notice": "494376",
+        "title": "DANS L'OCÉAN : CHERCHE ET TROUVE 100 ANIMAUX",
+        "author": "Jalbert, Philippe",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/Yu497PyINql2jL3vN6xJ2w2/978-2-01-718122-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/494376",
+        "order": 99
+      },
+      {
+        "id_notice": "494723",
+        "title": "L'EMPIRE URBAIN DE LA FINANCE : POUVOIRS ET INÉGAL...",
+        "author": "Guironnet, Antoine",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/LIP5Htj3xnHt2XEr5wr96A2/978-2-35480-274-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/494723",
+        "order": 99
+      },
+      {
+        "id_notice": "494500",
+        "title": "ATLAS DES MOBILITÉS ET DES TRANSPORTS : PRATIQUES,...",
+        "author": "Bernier, Xavier",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/lQ_xuRjeBokoG8cE74CvaA2/978-2-08-029625-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/494500",
+        "order": 99
+      },
+      {
+        "id_notice": "495337",
+        "title": "NÉES REBELLES : JEUNES FILLES AU POING LEVÉ",
+        "author": "Morin, Fabien",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/_qDQnkNhCktlsJQZxMbqYg2/978-2-493184-98-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/495337",
+        "order": 99
+      },
+      {
+        "id_notice": "495490",
+        "title": "ECOUTE LA BALEINE CHANTER",
+        "author": "Chan, Elodie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/r7etEdqOveu1RvnfizXPkQ2/978-2-211-33140-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/495490",
+        "order": 99
+      },
+      {
+        "id_notice": "495719",
+        "title": "LA GUERRE DES MOTS",
+        "author": "Derkaoui, Selim",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/BDToftihGTJDv5z-x7Kcjw2/978-2-36935-376-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/495719",
+        "order": 99
+      },
+      {
+        "id_notice": "495740",
+        "title": "VOITURES : FAKE OR NOT?",
+        "author": "Bigo, Aurélien",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/OWHpmPxlt0IIajsbkGwN8Q2/979-10-301-0480-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/495740",
+        "order": 99
+      },
+      {
+        "id_notice": "496301",
+        "title": "MANIFS ET STATIONS : LE MÉTRO DES MILITANT-E-S",
+        "author": "Cock, Laurence de",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/uipXKDauSPgaxaGiwRs7nw2/978-2-7082-4619-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/496301",
+        "order": 99
+      },
+      {
+        "id_notice": "496507",
+        "title": "L'OBSESSION ÉGALITAIRE : COMMENT LA LUTTE CONTRE L...",
+        "author": "Le Noan, Erwan",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ePasaAb7f5XxyNGaZK3xkA2/978-2-258-20338-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/496507",
+        "order": 99
+      },
+      {
+        "id_notice": "496920",
+        "title": "JE PLEURE ENCORE LA BEAUTÉ DU MONDE",
+        "author": "McConaghy, Charlotte",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/WPXRhL8gSTfT0UlJk_gzvg2/978-2-330-18647-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/496920",
+        "order": 99
+      },
+      {
+        "id_notice": "497310",
+        "title": "ASHA ET HAZEL : GARDIENS DE LA FORÊT",
+        "author": "Fouquet, Marie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/hYs9bf1CtKwdrzzYcPL3vQ2/978-2-38349-300-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/497310",
+        "order": 99
+      },
+      {
+        "id_notice": "496228",
+        "title": "MILIEU",
+        "author": "Faure, Damien",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/215554",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/496228",
+        "order": 99
+      },
+      {
+        "id_notice": "498687",
+        "title": "NOTRE CHÂTEAU DANS LES ARBRES",
+        "author": "Farrant, Natasha",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/jk2L3TXQ3dn7L_5dSxt0tQ2/978-2-07-519650-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/498687",
+        "order": 99
+      },
+      {
+        "id_notice": "498906",
+        "title": "LES ENFANTS DE L'ANTHROPOCÈNE : DES JEUNES AU COEU...",
+        "author": "Lack, Bella (Cahier militant)",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/9j0RhU5EZ87m_NxpyOFKsA2/978-2-330-19462-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/498906",
+        "order": 99
+      },
+      {
+        "id_notice": "498988",
+        "title": "AU CHANT DES GRENOUILLES. URANIA, LA SORCIÈRE [1]",
+        "author": "Canepa, Barbara",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/WtbTZXpSw0lPc_LS52dhQA2/978-2-38561-018-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/498988",
+        "order": 99
+      },
+      {
+        "id_notice": "499658",
+        "title": "PARADIS",
+        "author": "Abaturov, Alexander",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/284275",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/499658",
+        "order": 99
+      },
+      {
+        "id_notice": "500458",
+        "title": "ENTRE-SOI : LE SÉPARATISME DES RICHES",
+        "author": "Dubourthoumieu, Gwenn",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/h7NUCDcQZoxHgtd5wXRJ7Q2/978-2-35017-616-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/500458",
+        "order": 99
+      },
+      {
+        "id_notice": "500455",
+        "title": "(RE)PENSER LES VILLES",
+        "author": "Vadelorge, Loïc",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/T3mWr8zEuyOXee0HK-tQOw2/978-2-200-63978-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/500455",
+        "order": 99
+      },
+      {
+        "id_notice": "500517",
+        "title": "LES NOUVEAUX SEIGNEURS",
+        "author": "Forray, Jean-Baptiste",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/KIXFFfk5bBwpmKWiUvZuHg2/979-10-375-1366-3/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/500517",
+        "order": 99
+      },
+      {
+        "id_notice": "521079",
+        "title": "UN DÉNI FRANÇAIS : ENQUÊTE SUR L'ÉLEVAGE INDUSTRIE...",
+        "author": "Du Saint, Caroline",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/toHsKQn8rPNdlxP1r-WPAQ2/978-2-38577-122-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/521079",
+        "order": 99
+      },
+      {
+        "id_notice": "501615",
+        "title": "L'ENVERS DES FRIPES : LES VÊTEMENTS DANS LES PLIS ...",
+        "author": "Durand, Emmanuelle",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/wwnB1TlqrLbBcyIssp3n-Q2/978-2-85061-211-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/501615",
+        "order": 99
+      },
+      {
+        "id_notice": "501682",
+        "title": "LA VOIX DE MELBA",
+        "author": "Cadier, Morgane de",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/zDy402-ir-ojaWCn8dWrWg2/978-2-35263-427-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/501682",
+        "order": 99
+      },
+      {
+        "id_notice": "501738",
+        "title": "LA RUÉE MINIÈRE AU XXIE SIÈCLE : ENQUÊTE SUR LES M...",
+        "author": "Izoard, Celia",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/sFowR_lbU8jPqF8N4sx9Vg2/978-2-02-151528-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/501738",
+        "order": 99
+      },
+      {
+        "id_notice": "502115",
+        "title": "PÉNURIES : QUAND TOUT VIENT À MANQUER",
+        "author": "Duterme, Renaud",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/TrhPawFloz7JQGE70pBEvg2/978-2-228-93493-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/502115",
+        "order": 99
+      },
+      {
+        "id_notice": "502638",
+        "title": "LE RÉCHAUFFEMENT CLIMATIQUE",
+        "author": "Ledu, Stéphanie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/NnvfKXqDH4ErPCtrlTfC2g2/978-2-408-05342-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/502638",
+        "order": 99
+      },
+      {
+        "id_notice": "503212",
+        "title": "RENDRE L'EAU À LA TERRE : ALLIANCES DANS LES RIVIÈ...",
+        "author": "Morizot, Baptiste",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/WjrpT6gLCRuCyYTaQ2FgUA2/978-2-330-19418-5/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/503212",
+        "order": 99
+      },
+      {
+        "id_notice": "501421",
+        "title": "MISSION PLANÈTE. LES FORÊTS",
+        "author": "Clément, Hugo",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/Sf0TKsbYgExYeLH50Tsnrw2/978-2-213-72641-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/501421",
+        "order": 99
+      },
+      {
+        "id_notice": "503145",
+        "title": "MIGRATIONS",
+        "author": "McConaghy, Charlotte",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/4CCo40_PaW_ZUKzSaYbp9g2/978-2-253-93617-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/503145",
+        "order": 99
+      },
+      {
+        "id_notice": "505290",
+        "title": "LE COUAC",
+        "author": "Bonardi, Lisa",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/mpytZ9OOtbN_ewJnlDTHPg2/978-2-211-33751-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/505290",
+        "order": 99
+      },
+      {
+        "id_notice": "505665",
+        "title": "BIODIVERSITÉ : FAKE OR NOT ?",
+        "author": "Grandcolas, Philippe",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ggLrC_xs4F55p0ri0uCR4Q2/979-10-301-0538-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/505665",
+        "order": 99
+      },
+      {
+        "id_notice": "506769",
+        "title": "C'EST À QUI ÇA ?",
+        "author": "Saudo, Coralie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ZFfi0B2T04h1FO7ZktQCug2/978-2-211-34432-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/506769",
+        "order": 99
+      },
+      {
+        "id_notice": "518662",
+        "title": "MONDE AGRICOLE : LA FRACTURE DE L'EAU",
+        "author": "Nick, Christophe",
+        "fmt": "Vidéo",
+        "loc": "Disponible",
+        "img": "https://www.adav-assoc.com/4DACTION/GetImage/294733",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/518662",
+        "order": 99
+      },
+      {
+        "id_notice": "520661",
+        "title": "LES MILLIARDAIRES NE PAIENT PAS DIMPÔT SUR LE REVE...",
+        "author": "Zucman, Gabriel",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/uz86UkRjmfO52pYJG-ZG5Q2/978-2-02-153860-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/520661",
+        "order": 99
+      },
+      {
+        "id_notice": "520705",
+        "title": "2049 : CE QUE LE CLIMAT VA FAIRE À L'EUROPE",
+        "author": "Wallenhorst, Nathanaël",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/z3G7tEpt9YlqbcJKa5jGmg2/978-2-02-158446-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/520705",
+        "order": 99
+      },
+      {
+        "id_notice": "520551",
+        "title": "PETITE PHILOSOPHIE DES MOBILITÉS : LA ROUTE, ÉCOLE...",
+        "author": "Guillot, Apolline",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/5ZaB2sYRkeLwSqpH0Gh9Hw2/978-2-487699-07-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/520551",
+        "order": 99
+      },
+      {
+        "id_notice": "521596",
+        "title": "FINANCE : FAKE OR NOT?",
+        "author": "Giraud, Gaël",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/2uDXcReyEhpFp0jjrAUL1g2/979-10-301-0632-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/521596",
+        "order": 99
+      },
+      {
+        "id_notice": "521590",
+        "title": "SUCCESSIONS. SUCCESSIONS",
+        "author": "Bacqué, Raphaëlle",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/Ot1fjM3a_X1JhQFTQvaFKw2/978-2-226-49771-0/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/521590",
+        "order": 99
+      },
+      {
+        "id_notice": "518852",
+        "title": "VOYAGES ZÉRO CARBONE (OU PRESQUE) : 80 ITINÉRAIRES...",
+        "author": "Lonely planet, 2023",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/r_rlnWNN64ntFsJ-Ixz24A2/978-2-38492-360-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/518852",
+        "order": 99
+      },
+      {
+        "id_notice": "525403",
+        "title": "OCÉAN",
+        "author": "Selena, Elena",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/ErdR_Lr76EELbPbJ-bAwsw2/978-2-07-522787-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/525403",
+        "order": 99
+      },
+      {
+        "id_notice": "525512",
+        "title": "LES FANTÔMES DE SHEARWATER",
+        "author": "McConaghy, Charlotte",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/qIFp81W9CUM-X8wAoCyusA2/978-2-330-21613-9/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/525512",
+        "order": 99
+      },
+      {
+        "id_notice": "526690",
+        "title": "LE COMPLEXE",
+        "author": "Albrecht, Lucie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/XvWSKU5H_NEUEK2hkiDyPw2/978-2-203-25837-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/526690",
+        "order": 99
+      },
+      {
+        "id_notice": "526928",
+        "title": "LE TRIOMPHE DES ÉGOÏSMES : UNE NOUVELLE CONTRAINTE...",
+        "author": "Peugny, Camille",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/5_bcGbioodw0MzeWzRMmVg2/978-2-13-088791-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/526928",
+        "order": 99
+      },
+      {
+        "id_notice": "526991",
+        "title": "ENERGIE ET INÉGALITÉS : UNE HISTOIRE POLITIQUE",
+        "author": "Chancel, Lucas",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/oBKt7YTrwzr-YyEROtDhbA2/978-2-02-151612-8/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/526991",
+        "order": 99
+      },
+      {
+        "id_notice": "527730",
+        "title": "LA CLASSE ET LA FONCTION",
+        "author": "Alves, Mariana",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/_VJ7VrvGWbbw5wqRFAxUEw2/978-2-36732-308-4/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/527730",
+        "order": 99
+      },
+      {
+        "id_notice": "528081",
+        "title": "LA FOLLE IDÉE DE SUZETTE LA MOUETTE",
+        "author": "Carquain, Sophie",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/KzYlXpW0TF_VCh3wn_h_Dw2/978-2-88986-056-2/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/528081",
+        "order": 99
+      },
+      {
+        "id_notice": "529073",
+        "title": "L'ÎLE DES RICHES",
+        "author": "Christin, Pierre",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/6EG_Ga2WcV50jwVh_1DxDg2/978-2-205-21317-1/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/529073",
+        "order": 99
+      },
+      {
+        "id_notice": "529268",
+        "title": "LA SOLITUDE DES VIVANTS : LES ILLUSIONS DU \"LIEN S...",
+        "author": "Bordiec, Sylvain",
+        "fmt": "Livre",
+        "loc": "Disponible",
+        "img": "https://marketplace.archimed.fr/Cover/AGLO/MONO/_zRIaK21j9NYY8aKMbs8uQ2/979-10-97084-51-6/MEDIUM?fallback=https%3a%2f%2fbibliotheques.agglopolys.fr%2fui%2fskins%2fdefault%2fermes-front%2fimages%2fGeneral%2fDocType%2fMONO_MEDIUM.png",
+        "link": "https://bibliotheques.agglopolys.fr/EXPLOITATION/Default/doc/AGLO/529268",
+        "order": 99
+      }
+    ]
   }
 }
