@@ -9642,7 +9642,7 @@
   {
     "id": 500,
     "Titre": "Les Bons Clics : Les bases de la navigation sur le web",
-    "Catégorie": "Initiation numérique",
+    "Catégorie": "Initiation informatique",
     "Localisation": "Médiathèque Maurice-Genevoix, ETNA",
     "Date_Debut": "2027-01-15",
     "Date_Fin": "2027-01-15",
@@ -10096,13 +10096,15 @@
     "Reservation": "TRUE",
     "Agents_Prevus": [
       "L",
-      "Teffe Cécile"
+      "Teffe Cécile",
+      "Ahmed BELLAHOUEL"
     ],
     "Animateurs_Biblio": [
       "L",
-      "Teffe Cécile"
+      "Teffe Cécile",
+      "Ahmed BELLAHOUEL"
     ],
-    "Besoin_RH": 2,
+    "Besoin_RH": 3,
     "Section_Requise": "",
     "Creneau_RH": "",
     "Impact_SP": false,
