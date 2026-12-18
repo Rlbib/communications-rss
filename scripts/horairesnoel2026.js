@@ -1002,7 +1002,8 @@
                     </svg>
                 </span>
                 <span>
-    <strong>Fêtes de fin d'année (24 déc. – 4 janv.) :</strong> horaires adaptés, fermetures et boîtes de retour en pause — vos retours sont prolongés jusqu'au 5 ou 6 janvier.
+    <strong>Fêtes de fin d'année :</strong> consultez le calendrier pour connaître les jours de fermeture, ainsi que les fermetures anticipées des 24 et 31 décembre.
+Durant cette période, les boîtes de retour seront inaccessibles : vous avez jusqu'au 5 janvier pour rendre vos emprunts (6 janvier à la médiathèque Rose-Valland).
 </span>
             </div>
             <button class="hol-cta" id="jo-hol" type="button">
@@ -1152,7 +1153,7 @@
                                 <tr>
                                     <td class="tl-sticky">
                                         Rose-Valland
-                                        <span class="tl-sub">Vineuil</span>
+                                        <span class="tl-sub">Veuzain-sur-Loire</span>
                                     </td>
                                     <td class="c-early">
                                         15h–17h30
