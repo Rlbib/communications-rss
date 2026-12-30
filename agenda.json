@@ -11054,6 +11054,74 @@
     "Commentaire_RH": ""
   },
   {
+    "id": 603,
+    "Titre": "Just Dance !",
+    "Catégorie": "animation JV",
+    "Localisation": "Bibliothèque Abbé-Grégoire, espace Musique, Cinéma et Jeux vidéo",
+    "Date_Debut": "2027-03-24",
+    "Date_Fin": "2027-03-24",
+    "Description": "",
+    "Heure": "entre 14h - 16h",
+    "Durée": "2h",
+    "Public_cible": "Tout public",
+    "Ville": "",
+    "URL_de_l_image": "Je ne n'arrives pas à insérer les visuels dans le Grist !?",
+    "Lien": "",
+    "Reservation": "TRUE",
+    "Agents_Prevus": [
+      "L",
+      "Mathias HUBERT",
+      "Christele DELIOT",
+      "Olivier Nicolas"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "Mathias HUBERT",
+      "Christele DELIOT",
+      "Olivier Nicolas"
+    ],
+    "Besoin_RH": 4,
+    "Section_Requise": "",
+    "Creneau_RH": "",
+    "Impact_SP": false,
+    "Statut_RH": "",
+    "Commentaire_RH": ""
+  },
+  {
+    "id": 602,
+    "Titre": "Affronter un champion de e-sport sur FC27",
+    "Catégorie": "animation",
+    "Localisation": "Bibliothèque Abbé-Grégoire, espace Musique, Cinéma et Jeux vidéo",
+    "Date_Debut": "2027-04-14",
+    "Date_Fin": "2027-04-14",
+    "Description": "Corentin participe à divers championnats internationaux autour du jeu de foot FC27.\nVenez échanger avec lui ,  autour de son métier et aussi pour des conseils et autres astuces dans le jeu.\nOserez-vous l'affronter ?",
+    "Heure": "entre 14h - 16h",
+    "Durée": "2h",
+    "Public_cible": "Tout public",
+    "Ville": "",
+    "URL_de_l_image": "Je ne n'arrives pas à insérer les visuels dans le Grist !?",
+    "Lien": "",
+    "Reservation": "FALSE",
+    "Agents_Prevus": [
+      "L",
+      "Mathias HUBERT",
+      "Christele DELIOT",
+      "Olivier Nicolas"
+    ],
+    "Animateurs_Biblio": [
+      "L",
+      "Mathias HUBERT",
+      "Christele DELIOT",
+      "Olivier Nicolas"
+    ],
+    "Besoin_RH": 4,
+    "Section_Requise": "",
+    "Creneau_RH": "",
+    "Impact_SP": false,
+    "Statut_RH": "",
+    "Commentaire_RH": ""
+  },
+  {
     "id": 385,
     "Titre": "Sans titre",
     "Catégorie": "Animation",
